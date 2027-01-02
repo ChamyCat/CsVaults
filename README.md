@@ -1,8 +1,8 @@
 # CsVaults | Vaults Plugin
 
-# SOCIALS:
-- Discord → @chamyler
-- Contact → @chamyler
+# **SOCIALS:**
+**Discord** → @chamyler
+**Server** → https://discord.gg/jYPSW5qXkg
 
 
 # FEATURES:
